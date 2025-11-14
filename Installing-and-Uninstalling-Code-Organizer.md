@@ -11,7 +11,6 @@ Once you have PS 7 installed and the pode/pode.web modules installed:
 2. Open a PowerShell terminal AS ADMINISTRATOR and change to the directory that you downloaded the file to
 3. Run: pwsh.exe -executionpolicy bypass -file installer_codeOrganizer.ps1
 4. Walk through the installer (answer YES). This will setup the folders, download the files, create a shortcut to start/stop the service and install the service
-5. Once the installer is finished, wait about 60 seconds, open a browser and go to http://localhost:8089
 
 NOTE# if the installer finds a version of Code Organizer, it will automatically go to the uninstaller with no option of install.
 
