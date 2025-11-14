@@ -1,3 +1,7 @@
+### The Code Hub
+
+The Code hub is where the meat and potatoes are. This is where you enter your code to be stored, pull it back up, update it or delete it.
+
 Click on the Code Hub entry to get started. This will bring up a tabbed page that allows you to add entries to each category. The PowerShell page has two options. One option to upload a script (ps1) file OR the option to paste your code into a page and upload it that way. 
 
 You can now start entering code in to Code Organizer!! Choose the tab with the type of code that you would like to add. Click that pages "Add" button and fill out the form. 
