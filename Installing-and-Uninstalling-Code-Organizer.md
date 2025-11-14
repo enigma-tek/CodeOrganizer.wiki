@@ -8,7 +8,7 @@ If they are not there after you installed them, you can copy them to that folder
 Once you have PS 7 installed and the pode/pode.web modules installed:
 
 1. Go to the main page of this repo and open the Installer Folder and download the installer_codeOrganizer.ps1 file
-2. Open a PowerShell terminal and change to the directory that you downloaded the file to
+2. Open a PowerShell terminal AS ADMINISTRATOR and change to the directory that you downloaded the file to
 3. Run: pwsh.exe -executionpolicy bypass -file installer_codeOrganizer.ps1
 4. Walk through the installer (answer YES). This will setup the folders, download the files, create a shortcut to start/stop the service and install the service
 5. Once the installer is finished, wait about 60 seconds, open a browser and go to http://localhost:8089
@@ -17,4 +17,4 @@ NOTE# if the installer finds a version of Code Organizer, it will automatically 
 
 ### Un-Installing Code Organizer
 
-1. To un-install Code Organizer, re-run (or download and re-run) the installer as specified above. The installer will see that you have Code Organizer already installed and will run the un-installer and ask if you would like to remove it. This will stop the service, remove the service, remove the files and remove the desktop short cut
+1. To un-install Code Organizer, re-run (or download and re-run) the installer as specified above. The installer will see that you have Code Organizer already installed and will run the un-installer and ask if you would like to remove it. This will stop the service, remove the service, remove the files and remove the desktop short cut (Dont forget to run the PS Terminal AS ADMINISTRATOR)
