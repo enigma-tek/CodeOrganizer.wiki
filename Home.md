@@ -9,3 +9,5 @@ The Wiki includes the following articles:
 * [The Code Hub](https://github.com/enigma-tek/CodeOrganizer/wiki/The-Code-Hub)
 
 * [Settings (Form Options, Recycle Bin and the Update Page)](https://github.com/enigma-tek/CodeOrganizer/wiki/Settings-(Form-Options,-Recycle-Bin-and-the-Update-Page))
+
+* [Updating Code Organizer](https://github.com/enigma-tek/CodeOrganizer/wiki/Updating-Code-Organizer)
