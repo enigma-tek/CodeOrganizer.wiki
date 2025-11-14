@@ -12,7 +12,10 @@ Once you have PS 7 installed and the pode/pode.web modules installed:
 3. Run: pwsh.exe -executionpolicy bypass -file installer_codeOrganizer.ps1
 4. Walk through the installer (answer YES). This will setup the folders, download the files, create a shortcut to start/stop the service and install the service
 
-NOTE# if the installer finds a version of Code Organizer, it will automatically go to the uninstaller with no option of install.
+NOTES# 
+1. If the installer finds a version of Code Organizer, it will automatically go to the uninstaller with no option of install
+2. If you have the Windows Firewall on (You should!) it may ask to add an exception for the port number after install and the service starts up
+3. There will be a shortcut on your desktop to Start and Stop the service as you see fit. The service is set to automatic and will start with Windows
 
 ### Un-Installing Code Organizer
 
