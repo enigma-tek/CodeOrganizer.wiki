@@ -1,0 +1,7 @@
+1.0.1
+Fixed auto pull new updater. The updater ps1 file should have been auto updating in the background on run so that if any changes to the core were needed the updater could be updated prior to a new release. This is a fix for that so that if the updater needs to be updated and downloaded it does it on home page load instead of the update page load.
+
+***
+
+1.0.0
+Initial Release as stated on pages. Code hub, installer, updater, etc.
