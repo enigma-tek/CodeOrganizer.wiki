@@ -10,6 +10,6 @@ The Wiki includes the following articles:
 
 * [Settings (Form Options, Recycle Bin and the Update Page)](https://github.com/enigma-tek/CodeOrganizer/wiki/Settings-(Form-Options,-Recycle-Bin-and-the-Update-Page))
 
-* [Updating Code Organizer](https://github.com/enigma-tek/CodeOrganizer/wiki/Updating-Code-Organizer)
+* [Updating Code Organizer](https://github.com/enigma-tek/CodeOrganizer/wiki/How-to-Update-Code-Organizer)
 
 * [VERSIONS](https://github.com/enigma-tek/CodeOrganizer/wiki/VERSIONS)
