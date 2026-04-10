@@ -1,3 +1,8 @@
+1.1.0
+Added the Links section to the hub and now links can be stored. Added more choices in the commands section - CMD, BASH and Python
+
+***
+
 1.0.2
 Fixed a bug in the home page code that was pointing to the wrong file location. This made the check for a newer updater file to fail.
 
